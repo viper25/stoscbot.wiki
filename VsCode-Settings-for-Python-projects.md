@@ -20,4 +20,9 @@ Setup vscode's `settings.json` as
 }
 ```
 
+The file `${workspaceFolder}/.vscode/.env` should contain:
+```
+PYTHONPATH=./
+```
+
 The `terminal.integrated` settings are set based on [this](https://binx.io/2020/03/05/setting-python-source-folders-vscode/) article so that individual files may be debugged. 
