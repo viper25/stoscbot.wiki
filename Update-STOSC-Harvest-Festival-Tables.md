@@ -1,4 +1,4 @@
-## Update harvest Festival Contributors
+## Update Contributors
 
 
 ```py
@@ -134,7 +134,7 @@ if __name__ == '__main__':
     populate_harvest_contributors()
 ```
 
-## Update harvest Festival Winners
+## Update Winners
 
 ```py
 import boto3
